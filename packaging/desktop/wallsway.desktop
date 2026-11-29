@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=WallSway
+Comment=Appearance-aware wallpaper controls
+Exec=wallsway-gui
+Icon=wallsway
+Terminal=false
+Categories=Settings;DesktopSettings;

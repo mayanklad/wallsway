@@ -1,0 +1,17 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash -n scripts/install.sh && bash -n scripts/uninstall.sh
+      - run: test -f Cargo.lock
+      - run: cargo test --all-targets --locked
+      - run: cargo build --release --locked
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cargo-lock
+          path: Cargo.lock
+      - run: python3 -m py_compile packaging/desktop/wallsway-gui scripts/uninstall.py

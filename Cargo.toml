@@ -1,7 +1,20 @@
 [package]
 name = "wallsway"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 license = "MIT"
-
 [dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+rand = "0.8"
+directories = "6"
+toml = "0.8"
+zbus = "5"
+
+fs2 = "0.4"
+
+tempfile = "3"

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="600" viewBox="0 0 1800 600"><defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#10130F"/><stop offset="1" stop-color="#09221D"/></linearGradient><linearGradient id="band" x2="100%" y2="100%"><stop stop-color="#00CDA4"/><stop offset="1" stop-color="#07594C"/></linearGradient><linearGradient id="bright" x2="100%" y2="40%"><stop stop-color="#CCFF00"/><stop offset="1" stop-color="#00E5A0"/></linearGradient></defs><rect width="1800" height="600" fill="url(#bg)"/><path d="M0 0H340L0 174Z" fill="#07594C" opacity=".85"/><path d="M1200 600 Q1225 526 1290 498L1800 280V600Z" fill="url(#band)"/><path d="M1345 600 Q1365 560 1420 538L1800 400V600Z" fill="url(#bright)"/><g transform="translate(235 125) scale(0.85)">
+<title>WallSway — Offset Layers</title>
+<defs>
+<path id="front" d="M17 294 L59 151 Q68 125 94 112 L305 17 Q329 6 342 23 Q353 36 345 59 L304 207 Q296 233 270 246 L61 327 Q34 339 21 323 Q12 313 17 294Z"/>
+<path id="middle" d="M132 323 L174 178 Q181 153 205 140 L389 64 Q408 55 419 69 Q427 80 419 101 L381 241 Q372 270 347 281 L171 356 Q147 367 136 353 Q126 342 132 323Z"/>
+<path id="rear" d="M226 345 L265 209 Q273 185 295 175 L441 109 Q459 101 468 116 Q475 127 469 146 L433 278 Q425 303 401 315 L264 376 Q241 386 230 373 Q220 362 226 345Z"/>
+<linearGradient id="lime" x1="0%" y1="20%" x2="100%" y2="90%"><stop stop-color="#CCFF00"/><stop offset=".40" stop-color="#C2FA16"/><stop offset=".69" stop-color="#75F04B"/><stop offset="1" stop-color="#00E5A0"/></linearGradient>
+<linearGradient id="mint" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#00E5A0"/><stop offset="1" stop-color="#00C9B1"/></linearGradient>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#007A68"/><stop offset="1" stop-color="#009B85"/></linearGradient>
+<clipPath id="clip-mid"><use xlink:href="#middle"/></clipPath><clipPath id="clip-rear"><use xlink:href="#rear"/></clipPath>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<use xlink:href="#rear" fill="url(#teal)"/>
+<g clip-path="url(#clip-rear)"><use xlink:href="#middle" transform="translate(12 14)" fill="#003A32" opacity=".56" filter="url(#soft)"/></g>
+<use xlink:href="#middle" fill="url(#mint)"/>
+<g clip-path="url(#clip-mid)"><use xlink:href="#front" transform="translate(13 15)" fill="#004D3E" opacity=".58" filter="url(#soft)"/></g>
+<use xlink:href="#front" fill="url(#lime)"/>
+</g><rect x="695" y="194" width="9" height="198" fill="#CCFF00"/><text x="748" y="297" font-family="Manrope, Inter, sans-serif" font-weight="800" font-size="137" text-anchor="start" fill="#F5F8F1">WallSway</text><text x="755" y="363" font-family="Manrope, Inter, sans-serif" font-weight="500" font-size="43" text-anchor="start" fill="#C1D4C8">Wallpaper manager for Linux</text></svg>
